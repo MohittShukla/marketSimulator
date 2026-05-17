@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# C++ compiled binaries
+main
+engine_server
+*.o
+*.out
+*.dSYM/
+*.dylib
+*.a
+*.so
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build outputs
+dist/
+build/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.local
+.env.*.local
